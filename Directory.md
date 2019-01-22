@@ -11,28 +11,28 @@ src
 |  ├── LoginButton (LoginButton Component)
 |  ├── SelectCard (포지션 선택에서 사용되는 Select Card Component)
 |  ├── _DefaultComnponent (DefaultComponent 이것이 Skeleton Component로 이것을 복제해서 다른 Comnponent를 만드는데 사용)
-|  └── index.ts
-├── constants
-|  └── colors.ts
-├── index.css
-├── index.tsx
-├── logo.svg
-├── mocks
-|  └── Applicants.ts
-├── models
-|  ├── Applicant.ts
-|  └── Form.ts
-├── react-app-env.d.ts
-├── reducers
-|  └── rootReducer.ts
-├── sagas
-|  └── rootSaga.ts
-├── serviceWorker.ts
-└── views
-   ├── ApplicantView
-   ├── LandingView
-   ├── LoginView
-   ├── SelectPositionView
-   ├── _DefaultView
+|  └── index.ts (Component들을 한 파일로 묶는 index.ts)
+├── constants (프로젝트 전체 상수들을 모아둔 Directory)
+|  └── colors.ts (Style에 사용되는 Color HEX값을 모아둔 상수 집합 파일)
+├── index.css (기본적인 css, 신경 안써도 됨)
+├── index.tsx (Root React Component, 여기에 Redux에 관한 기본적인 셋팅이 되어있음 중요하지만 조금 다루기 어려움)
+├── logo.svg (없어질 파일)
+├── mocks (API 서버가 구축되기 전까지 Mocking할 데이터를 모아둔 Directory)
+|  └── Applicants.ts (지원자 Data)
+├── models (TypeScript에서 사용될 Interface 및 Enum들을 모아둔 파일)
+|  ├── Applicant.ts (지원자에 대한 Data Model)
+|  └── Form.ts (폼에 관련한 Data Model)
+├── react-app-env.d.ts (TypeScript에서 다양한 파일들을 import할 수 있도록 도와주는 Helper)
+├── reducers (Redux Reducer들을 모아두는 Directory)
+|  └── rootReducer.ts (Root Reducer)
+├── sagas (Redux-Saga의 Saga들을 모아두는 Directory)
+|  └── rootSaga.ts (Root Saga)
+├── serviceWorker.ts (PWA에 관련해서 ServiceWorker가 설정되어있는 파일)
+└── views (화면에 그려질 페이지를 담당하는 Container들을 모아둔 Directory)
+   ├── ApplicantView (지원자 관리 뷰)
+   ├── LandingView (랜딩페이지 - LoginView와 함께 Merge될 예정)
+   ├── LoginView (로그인페이지)
+   ├── SelectPositionView (포지션을 선택하는 뷰)
+   ├── _DefaultView (뷰를 새로 만들때 사용할 뼈대 코드, 이 코드를 복사해서 다른 View를 만들면 된다.)
    └── index.ts
 ```
